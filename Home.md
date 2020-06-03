@@ -48,7 +48,7 @@ El cliente dio un esquema visual de como desearía que se viera, no con una exig
 
 ![Componentes](https://github.com/AndersonDGueC/prueba_tec_pok/blob/master/img-doc/pokedex-2.png)
 
-##Descripción
+## Descripción
 Podemos observa varios componentes, a continuación se describirán por el color del recuadro y su posible funcionalidad:
 * _Rojo_: Corresponde al contenedor principal o componente padre, se lo nombra de esa manera,  ya que es lo 
 mas probable que albergue otros componentes dentro de el, en este caso llamados componentes hijos.
