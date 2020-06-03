@@ -38,3 +38,7 @@ debe utilizar ReactJS.
 5. Si construye más funcionalidades de las
 solicitadas en esta prueba, no se tienen en
 cuenta a la hora de la evaluación.
+
+# Algoritmo
+Se evidencio el paso a paso para la solución de los requisitos anteriormente mencionados, vistos desde la funcionalidad de la aplicación o lógica de negocio
+![Diagrama de flujo](https://github.com/AndersonDGueC/prueba_tec_pok/blob/master/img-doc/diagrama_flujo_pok.png)
