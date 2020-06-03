@@ -42,3 +42,8 @@ cuenta a la hora de la evaluación.
 # Algoritmo
 Se evidencio el paso a paso para la solución de los requisitos anteriormente mencionados, vistos desde la funcionalidad de la aplicación o lógica de negocio
 ![Diagrama de flujo](https://github.com/AndersonDGueC/prueba_tec_pok/blob/master/img-doc/diagrama_flujo_pok.png)
+
+# Descomposición en componentes
+El cliente dio un esquema visual de como desearía que se viera, no con una exigencia de detalles, pero si con una estructura donde fuera entendible el objetivo de la página
+
+![Componentes](https://github.com/AndersonDGueC/prueba_tec_pok/blob/master/img-doc/pokedex-2.png)
