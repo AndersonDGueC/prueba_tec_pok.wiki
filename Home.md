@@ -47,3 +47,11 @@ Se evidencio el paso a paso para la solución de los requisitos anteriormente me
 El cliente dio un esquema visual de como desearía que se viera, no con una exigencia de detalles, pero si con una estructura donde fuera entendible el objetivo de la página
 
 ![Componentes](https://github.com/AndersonDGueC/prueba_tec_pok/blob/master/img-doc/pokedex-2.png)
+
+##Descripción
+Podemos observa varios componentes, a continuación se describirán por el color del recuadro y su posible funcionalidad:
+* _Rojo_: Corresponde al contenedor principal o componente padre, se lo nombra de esa manera,  ya que es lo 
+mas probable que albergue otros componentes dentro de el, en este caso llamados componentes hijos
+* _Azul_: Es un componente hijo, el cual habilita la posibilidad de buscar los pokemon
+* __Naranja__: Es un componente hijo, el cual contiene las tarjetas de cada pokemon o solamente el pokemon generado en el componente de busqueda.
+* __Morado__: Es la tarjeta pokemon, donde indica la descripción principal o detallada del pokemon.
