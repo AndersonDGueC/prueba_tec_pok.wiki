@@ -6,3 +6,33 @@ requisitos que debe tener la página, la lógica de negocio o funcionamiento; co
 * **Descomposición de los componentes**
 * **Herramientas usadas**
 * **Despliege**
+
+# Requisitos
+
+## Características
+ 
+1. Debe tener un listado de pokemon, donde debe aparecer al menos su foto,
+nombre, número y tipo (o tipos).
+2. Deben aparecer los 25 primeros pokemon (para tener la información detallada
+de cada uno, tendremos que hacer una petición al servidor y recuerda que hay
+un límite).
+3. Los pokemon deben poder filtrarse por nombre.
+4. En el listado principal debe aparecer, si el pokemon es una evolunción de otro,
+de cuál proviene.
+5. Usar el router de React para que, al hacer click sobre la tarjeta de un pokemon,
+aparezca una pantalla de detalle con más información detallada de ese
+pokemon. Por ejemplo: altura, peso, habilidades, imágenes del pokemon y sus
+evoluciones
+6. Usar algún tipo de transición de tu elección al mostrar/ocultar el componente
+de detalle de pokemon
+
+## Requisitos técnicos
+1. La aplicación Web debe funcionar en Chrome.
+2. Puede utilizar cualquier lenguaje que transpile
+a JS.
+3. Para la construcción de una aplicación web
+debe utilizar ReactJS.
+4. Puede utilizar cualquier framework CSS.
+5. Si construye más funcionalidades de las
+solicitadas en esta prueba, no se tienen en
+cuenta a la hora de la evaluación.
